@@ -61,3 +61,5 @@ audio{width:100%;margin:2px 0 14px}
 .track{margin:12px 0 4px}
 .cat-video{display:block;max-width:300px;width:100%;border-radius:12px;margin:12px 0 4px;border:1px solid var(--line)}
 @media(max-width:600px){.gallery-4{grid-template-columns:repeat(2,1fr)}}
+.goc-video{display:block;max-width:340px;width:100%;border-radius:12px;margin:12px 0;border:1px solid var(--line);background:#050a0c}
+.cat-single{display:block;max-width:360px;width:100%;border-radius:12px;margin:12px 0;border:1px solid var(--line)}
