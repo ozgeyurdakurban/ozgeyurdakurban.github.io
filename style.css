@@ -73,3 +73,7 @@ header{background:rgba(255,250,245,.94)}
 .closing .label{margin:0 0 14px}
 .closing blockquote{margin:0 auto;max-width:640px;font-size:1.12rem;line-height:1.85;font-style:italic;color:#3d352e}
 .closing blockquote::before{content:"";display:block;width:36px;height:2px;background:var(--accent);margin:0 auto 22px}
+
+/* compact lists (conferences) */
+.list.compact{font-size:.98rem}
+.list.compact li{margin-bottom:5px}
