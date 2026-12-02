@@ -64,7 +64,12 @@ audio{width:100%;margin:2px 0 14px}
 .goc-video{display:block;max-width:340px;width:100%;border-radius:12px;margin:12px 0;border:1px solid var(--line);background:#050a0c}
 .cat-single{display:block;max-width:360px;width:100%;border-radius:12px;margin:12px 0;border:1px solid var(--line)}
 
-/* personal thought */
-.thought{margin:22px 0;padding:6px 0 6px 20px;border-left:3px solid var(--accent)}
-.thought .label{margin:0 0 6px}
-.thought blockquote{margin:0;font-size:1.05rem;line-height:1.75;font-style:italic;color:#3d352e}
+/* page warms up toward the bottom: academic on top, personal further down */
+body{background:linear-gradient(to bottom,#fffaf5 0%,#fffaf5 30%,#fdf1e7 70%,#fae8da 100%)}
+header{background:rgba(255,250,245,.94)}
+
+/* closing thought */
+.closing{text-align:center;padding:48px 0 24px;border-top:1px solid var(--line)}
+.closing .label{margin:0 0 14px}
+.closing blockquote{margin:0 auto;max-width:640px;font-size:1.12rem;line-height:1.85;font-style:italic;color:#3d352e}
+.closing blockquote::before{content:"";display:block;width:36px;height:2px;background:var(--accent);margin:0 auto 22px}
