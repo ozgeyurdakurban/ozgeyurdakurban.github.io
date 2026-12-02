@@ -77,3 +77,10 @@ header{background:rgba(255,250,245,.94)}
 /* compact lists (conferences) */
 .list.compact{font-size:.98rem}
 .list.compact li{margin-bottom:5px}
+
+/* avatar is now an image; job-market note on the first screen */
+img.avatar{object-fit:cover;background:#0b1114;padding:0}
+.market{margin:14px 0 0;padding:10px 14px;background:var(--accent-soft);border-radius:10px;font-size:.98rem}
+.market a{font-weight:600}
+.hero{align-items:flex-start}
+img.avatar{margin-top:10px}
