@@ -84,3 +84,15 @@ img.avatar{object-fit:cover;background:#0b1114;padding:0}
 .market a{font-weight:600}
 .hero{align-items:flex-start}
 img.avatar{margin-top:10px}
+
+/* hero artwork: a small network of choices */
+.hero{align-items:stretch}
+.hero-art{flex:0 0 190px;margin:0;border-radius:18px;overflow:hidden;position:relative;background:#0b1114;box-shadow:0 0 0 1px var(--line)}
+.hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-art figcaption{position:absolute;left:0;right:0;bottom:10px;text-align:center;font:italic .78rem Georgia,serif;color:#e0b84a;opacity:.85}
+.coin{transform-box:fill-box;transform-origin:center;animation:flip 4.5s ease-in-out infinite}
+@keyframes flip{0%,100%{transform:scaleX(1)}45%{transform:scaleX(.08)}55%{transform:scaleX(.08)}}
+.nd{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){.coin,.nd{animation:none}}
+@media(max-width:600px){.hero{align-items:stretch}.hero-art{flex:none;width:100%;height:170px}}
