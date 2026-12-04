@@ -107,3 +107,8 @@ img.avatar{float:left;width:210px;height:210px;margin:6px 34px 14px 0;shape-outs
 body::before{content:"";position:fixed;inset:-20px;z-index:-1;pointer-events:none;background:url(assets/bg-network-2.svg) center/cover no-repeat;filter:none;opacity:.26}
 img.avatar{shape-outside:none}
 @media(min-width:601px){nav a{margin-left:12px;font-size:14px}.brand{font-size:1rem}}
+
+/* featured job market paper and thesis */
+.featured .card.jmp{border-left:4px solid var(--accent);background:#fff}
+.featured .card.jmp h3{margin:.2em 0 .1em;font-size:1.25rem}
+.featured .label{margin:0 0 .3em}
