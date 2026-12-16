@@ -112,3 +112,7 @@ img.avatar{shape-outside:none}
 .featured .card.jmp{border-left:4px solid var(--accent);background:#fff}
 .featured .card.jmp h3{margin:.2em 0 .1em;font-size:1.25rem}
 .featured .label{margin:0 0 .3em}
+.lang{margin-left:18px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font:13px system-ui,-apple-system,sans-serif;color:var(--muted);white-space:nowrap}
+.lang a{margin:0!important;font-size:13px!important}
+.lang strong{color:var(--accent)}
+@media(max-width:600px){.lang{margin-left:0;display:inline-block;margin-top:4px}}
