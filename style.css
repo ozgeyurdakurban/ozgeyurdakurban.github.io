@@ -123,3 +123,4 @@ img.avatar{shape-outside:none}
 .viz img{display:block;width:100%;height:auto;border-radius:14px}
 .viz figcaption{margin-top:6px;font-style:italic;color:var(--muted);font-size:.95rem;text-align:center}
 .card .viz{margin:14px 0 4px}
+.counter{vertical-align:middle;height:18px}
