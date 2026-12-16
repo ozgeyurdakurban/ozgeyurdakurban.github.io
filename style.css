@@ -125,4 +125,5 @@ img.avatar{shape-outside:none}
 .card .viz{margin:14px 0 4px}
 .counter{vertical-align:middle;height:18px}
 .sc{display:block;border:1px solid var(--line);border-radius:12px;margin:6px 0 10px;background:#fff}
+.sc+.sc{margin-top:-2px}
 .track{margin:16px 0 4px}
