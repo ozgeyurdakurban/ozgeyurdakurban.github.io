@@ -116,3 +116,6 @@ img.avatar{shape-outside:none}
 .lang a{margin:0!important;font-size:13px!important}
 .lang strong{color:var(--accent)}
 @media(max-width:600px){.lang{margin-left:0;display:inline-block;margin-top:4px}}
+.netband{height:190px;overflow:hidden;opacity:.8;-webkit-mask-image:linear-gradient(to bottom,#000 35%,transparent 92%);mask-image:linear-gradient(to bottom,#000 35%,transparent 92%);margin-bottom:-70px;pointer-events:none}
+.netband img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:600px){.netband{height:120px;margin-bottom:-40px}}
