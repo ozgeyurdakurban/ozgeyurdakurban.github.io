@@ -119,3 +119,7 @@ img.avatar{shape-outside:none}
 .netband{height:190px;overflow:hidden;opacity:.8;-webkit-mask-image:linear-gradient(to bottom,#000 35%,transparent 92%);mask-image:linear-gradient(to bottom,#000 35%,transparent 92%);margin-bottom:-70px;pointer-events:none}
 .netband img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:600px){.netband{height:120px;margin-bottom:-40px}}
+.viz{margin:18px 0 10px}
+.viz img{display:block;width:100%;height:auto;border-radius:14px}
+.viz figcaption{margin-top:6px;font-style:italic;color:var(--muted);font-size:.95rem;text-align:center}
+.card .viz{margin:14px 0 4px}
